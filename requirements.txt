@@ -1,0 +1,8 @@
+# LLM 输出校验中间件 — 依赖清单
+# 安装: pip install -r requirements.txt
+# 开发: pip install -r requirements.txt -r requirements-dev.txt
+
+pydantic>=2.0
+shapely>=2.0
+python-Levenshtein>=0.25
+pyyaml>=6.0

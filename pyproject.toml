@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "validation-middleware"
+version = "0.1.0"
+description = "LLM 输出校验中间件 — 无人机智能巡检系统平台级校验层"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "Internal"}
+authors = [
+    {name = "Validation Middleware Team"},
+]
+
+dependencies = [
+    "pydantic>=2.0",
+    "shapely>=2.0",
+    "python-Levenshtein>=0.25",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "pytest-benchmark>=4.0",
+]
+
+[project.scripts]
+validate = "validation:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = ["-v", "--tb=short", "--strict-markers"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

@@ -3,7 +3,11 @@
     "allow": [
       "Bash(Get-ChildItem *)",
       "PowerShell(Get-ChildItem -Directory -Recurse | Where-Object { $_.FullName -notmatch 'node_modules|\\\\.git|__pycache__|\\\\.pytest_cache|venv|\\\\.venv' } | ForEach-Object { $_.FullName.Replace\\(\"D:\\\\9_p\\\\\", \"\"\\) })",
-      "PowerShell(git *)"
+      "PowerShell(git *)",
+      "PowerShell(pip install *)",
+      "PowerShell($bytes = [System.IO.File]::ReadAllBytes\\('src/validation/models/output.py'\\); Write-Host \"File size: $\\($bytes.Length\\) bytes\"; Write-Host \"First 4 bytes: $\\([System.BitConverter]::ToString\\($bytes[0..3]\\)\\)\"; Write-Host \"\"; Write-Host \"Looking for line 732 area...\"; $content = [System.Text.Encoding]::UTF8.GetString\\($bytes\\); $lines = $content -split '\\\\n'; Write-Host \"Line 732 \\(UTF8\\): $\\($lines[731]\\)\")",
+      "PowerShell(python scripts/find_unclosed.py)",
+      "PowerShell(python scripts/count_triple_quotes.py)"
     ]
   }
 }

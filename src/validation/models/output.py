@@ -721,7 +721,7 @@ class ValidationOutput:
 
     groundlens_geometric_scores: Optional[dict[str, Any]] = None
     """groundlens 几何分数（L2 空间计算的中间输出）。
-    仅调试模式。包含 SGI/DGI 中间值。""
+    仅调试模式。包含 SGI/DGI 中间值。"""
 
     # ========================================================================
     # 便捷方法
