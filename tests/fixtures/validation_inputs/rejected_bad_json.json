@@ -1,0 +1,16 @@
+{
+  "raw_user_text": "{\"指令\": \"起飞\", \"目标\": {\"纬度\": 31.23, \"经度\": 121.47",
+  "entities": [
+    {
+      "type": "DEVICE",
+      "value": "UAV-001",
+      "confidence": 0.85,
+      "raw_mention": "无人机",
+      "candidates": []
+    }
+  ],
+  "params": [],
+  "session_id": "test-session-005",
+  "timestamp": "2026-07-24T10:00:00Z",
+  "device_sn": "1581F00000000001"
+}

@@ -1,0 +1,46 @@
+{
+  "raw_user_text": "M300一号机沿R-3航线飞行，高度120米，速度23米每秒。",
+  "entities": [
+    {
+      "type": "DEVICE",
+      "value": "UAV-001",
+      "confidence": 0.94,
+      "raw_mention": "M300一号机",
+      "candidates": []
+    },
+    {
+      "type": "ROUTE",
+      "value": "ROUTE-R3",
+      "confidence": 0.92,
+      "raw_mention": "R-3航线",
+      "candidates": []
+    }
+  ],
+  "params": [
+    {
+      "name": "altitude_m",
+      "param_type": "FLOAT",
+      "value": 120.0,
+      "confidence": 0.90,
+      "raw_span": "高度120米",
+      "unit": "m",
+      "bounds": {"min": 0, "max": 120},
+      "required": true,
+      "default_value": null
+    },
+    {
+      "name": "speed_ms",
+      "param_type": "FLOAT",
+      "value": 23.0,
+      "confidence": 0.88,
+      "raw_span": "速度23米每秒",
+      "unit": "m/s",
+      "bounds": {"min": 1, "max": 23},
+      "required": false,
+      "default_value": 5.0
+    }
+  ],
+  "session_id": "test-session-015",
+  "timestamp": "2026-07-24T10:00:00Z",
+  "device_sn": "1581F00000000001"
+}

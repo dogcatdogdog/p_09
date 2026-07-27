@@ -1,0 +1,23 @@
+{
+  "raw_user_text": "派UAV-099执行东部海岸线巡检。",
+  "entities": [
+    {
+      "type": "DEVICE",
+      "value": "UAV-099",
+      "confidence": 0.75,
+      "raw_mention": "UAV-099",
+      "candidates": []
+    },
+    {
+      "type": "ROUTE",
+      "value": "ROUTE-R3",
+      "confidence": 0.85,
+      "raw_mention": "东部海岸线巡检",
+      "candidates": []
+    }
+  ],
+  "params": [],
+  "session_id": "test-session-008",
+  "timestamp": "2026-07-24T10:00:00Z",
+  "device_sn": "1581F00000000001"
+}

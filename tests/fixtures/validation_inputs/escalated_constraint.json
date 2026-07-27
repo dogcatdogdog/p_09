@@ -1,0 +1,35 @@
+{
+  "raw_user_text": "派Mavic 3E八号机执行东部海岸电力走廊巡检航线，飞行高度100米。",
+  "entities": [
+    {
+      "type": "DEVICE",
+      "value": "UAV-008",
+      "confidence": 0.68,
+      "raw_mention": "Mavic 3E八号机",
+      "candidates": []
+    },
+    {
+      "type": "ROUTE",
+      "value": "ROUTE-R3",
+      "confidence": 0.65,
+      "raw_mention": "东部海岸电力走廊巡检航线",
+      "candidates": []
+    }
+  ],
+  "params": [
+    {
+      "name": "altitude_m",
+      "param_type": "FLOAT",
+      "value": 100.0,
+      "confidence": 0.62,
+      "raw_span": "飞行高度100米",
+      "unit": "m",
+      "bounds": {"min": 0, "max": 500},
+      "required": true,
+      "default_value": null
+    }
+  ],
+  "session_id": "test-session-004",
+  "timestamp": "2026-07-24T10:00:00Z",
+  "device_sn": "1581F00000000001"
+}

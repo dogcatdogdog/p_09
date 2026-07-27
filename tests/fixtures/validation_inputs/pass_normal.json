@@ -1,0 +1,53 @@
+{
+  "raw_user_text": "使用M300一号机，执行东部海岸线巡检航线R-3，搭载H20T云台载荷，飞行高度100米，速度10米每秒。",
+  "entities": [
+    {
+      "type": "DEVICE",
+      "value": "UAV-001",
+      "confidence": 0.95,
+      "raw_mention": "M300一号机",
+      "candidates": []
+    },
+    {
+      "type": "ROUTE",
+      "value": "ROUTE-R3",
+      "confidence": 0.92,
+      "raw_mention": "R-3",
+      "candidates": []
+    },
+    {
+      "type": "PAYLOAD",
+      "value": "PLD-001",
+      "confidence": 0.90,
+      "raw_mention": "H20T云台载荷",
+      "candidates": []
+    }
+  ],
+  "params": [
+    {
+      "name": "altitude_m",
+      "param_type": "FLOAT",
+      "value": 100.0,
+      "confidence": 0.90,
+      "raw_span": "飞行高度100米",
+      "unit": "m",
+      "bounds": {"min": 0, "max": 500},
+      "required": true,
+      "default_value": null
+    },
+    {
+      "name": "speed_ms",
+      "param_type": "FLOAT",
+      "value": 10.0,
+      "confidence": 0.88,
+      "raw_span": "速度10米每秒",
+      "unit": "m/s",
+      "bounds": {"min": 1, "max": 23},
+      "required": false,
+      "default_value": 5.0
+    }
+  ],
+  "session_id": "test-session-001",
+  "timestamp": "2026-07-24T10:00:00Z",
+  "device_sn": "1581F00000000001"
+}

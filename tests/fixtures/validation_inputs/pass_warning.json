@@ -1,0 +1,42 @@
+{
+  "raw_user_text": "使用二号机执行R12变电站巡检航线，搭载气体检测载荷，飞行高度30米。",
+  "entities": [
+    {
+      "type": "DEVICE",
+      "value": "二号机",
+      "confidence": 0.78,
+      "raw_mention": "二号机",
+      "candidates": ["UAV-002"]
+    },
+    {
+      "type": "ROUTE",
+      "value": "R12",
+      "confidence": 0.75,
+      "raw_mention": "R12变电站巡检航线",
+      "candidates": ["ROUTE-R12"]
+    },
+    {
+      "type": "PAYLOAD",
+      "value": "PLD-002",
+      "confidence": 0.82,
+      "raw_mention": "气体检测载荷",
+      "candidates": []
+    }
+  ],
+  "params": [
+    {
+      "name": "altitude_m",
+      "param_type": "FLOAT",
+      "value": 30.0,
+      "confidence": 0.85,
+      "raw_span": "飞行高度30米",
+      "unit": "m",
+      "bounds": {"min": 0, "max": 500},
+      "required": true,
+      "default_value": null
+    }
+  ],
+  "session_id": "test-session-002",
+  "timestamp": "2026-07-24T10:00:00Z",
+  "device_sn": "1581F00000000001"
+}

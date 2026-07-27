@@ -1,0 +1,16 @@
+{
+  "raw_user_text": "",
+  "entities": [
+    {
+      "type": "DEVICE",
+      "value": "UAV-001",
+      "confidence": 0.90,
+      "raw_mention": "一号机",
+      "candidates": []
+    }
+  ],
+  "params": [],
+  "session_id": "test-session-006",
+  "timestamp": "2026-07-24T10:00:00Z",
+  "device_sn": "1581F00000000001"
+}

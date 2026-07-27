@@ -1,0 +1,104 @@
+{
+  "raw_user_text": "M300一号机沿R-3航线执行东部海岸电力走廊巡检，搭载H20T云台和可见光传感器，使用绝缘子缺陷检测算法，飞手张伟，起降于东部基地1号起降点，飞行高度100米，速度10米每秒，预计用时30分钟。",
+  "entities": [
+    {
+      "type": "DEVICE",
+      "value": "UAV-001",
+      "confidence": 0.95,
+      "raw_mention": "M300一号机",
+      "candidates": []
+    },
+    {
+      "type": "ROUTE",
+      "value": "ROUTE-R3",
+      "confidence": 0.93,
+      "raw_mention": "R-3航线",
+      "candidates": []
+    },
+    {
+      "type": "PAYLOAD",
+      "value": "PLD-001",
+      "confidence": 0.90,
+      "raw_mention": "H20T云台",
+      "candidates": []
+    },
+    {
+      "type": "SENSOR",
+      "value": "S-002",
+      "confidence": 0.88,
+      "raw_mention": "可见光传感器",
+      "candidates": []
+    }
+  ],
+  "params": [
+    {
+      "name": "altitude_m",
+      "param_type": "FLOAT",
+      "value": 100.0,
+      "confidence": 0.90,
+      "raw_span": "飞行高度100米",
+      "unit": "m",
+      "bounds": {"min": 0, "max": 500},
+      "required": true,
+      "default_value": null
+    },
+    {
+      "name": "speed_ms",
+      "param_type": "FLOAT",
+      "value": 10.0,
+      "confidence": 0.88,
+      "raw_span": "速度10米每秒",
+      "unit": "m/s",
+      "bounds": {"min": 1, "max": 23},
+      "required": false,
+      "default_value": 5.0
+    },
+    {
+      "name": "estimated_duration_s",
+      "param_type": "INTEGER",
+      "value": 1800,
+      "confidence": 0.85,
+      "raw_span": "预计用时30分钟",
+      "unit": "s",
+      "bounds": {"min": 0, "max": 3300},
+      "required": false,
+      "default_value": null
+    },
+    {
+      "name": "mission_zone_id",
+      "param_type": "STRING",
+      "value": "ZONE-01",
+      "confidence": 0.87,
+      "raw_span": "东部海岸电力走廊",
+      "unit": null,
+      "bounds": null,
+      "required": false,
+      "default_value": null
+    },
+    {
+      "name": "algorithm_id",
+      "param_type": "STRING",
+      "value": "ALG-001",
+      "confidence": 0.84,
+      "raw_span": "绝缘子缺陷检测算法",
+      "unit": null,
+      "bounds": null,
+      "required": false,
+      "default_value": null
+    },
+    {
+      "name": "airport_id",
+      "param_type": "STRING",
+      "value": "AP-001",
+      "confidence": 0.86,
+      "raw_span": "东部基地1号起降点",
+      "unit": null,
+      "bounds": null,
+      "required": false,
+      "default_value": null
+    }
+  ],
+  "session_id": "test-session-016",
+  "timestamp": "2026-07-24T10:00:00Z",
+  "device_sn": "1581F00000000001"
+}

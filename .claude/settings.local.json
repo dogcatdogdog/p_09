@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem *)",
+      "PowerShell(Get-ChildItem -Directory -Recurse | Where-Object { $_.FullName -notmatch 'node_modules|\\\\.git|__pycache__|\\\\.pytest_cache|venv|\\\\.venv' } | ForEach-Object { $_.FullName.Replace\\(\"D:\\\\9_p\\\\\", \"\"\\) })",
+      "PowerShell(git *)"
+    ]
+  }
+}

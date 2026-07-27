@@ -1,0 +1,23 @@
+{
+  "raw_user_text": "派1号无人机去巡检。",
+  "entities": [
+    {
+      "type": "DEVICE",
+      "value": "UAV-001",
+      "confidence": 0.88,
+      "raw_mention": "M300 RTK旗舰无人机配备H20T四合一云台最大航程15公里",
+      "candidates": []
+    },
+    {
+      "type": "ROUTE",
+      "value": "ROUTE-R3",
+      "confidence": 0.82,
+      "raw_mention": "东部海岸电力走廊",
+      "candidates": []
+    }
+  ],
+  "params": [],
+  "session_id": "test-session-011",
+  "timestamp": "2026-07-24T10:00:00Z",
+  "device_sn": "1581F00000000001"
+}
